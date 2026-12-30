@@ -1,0 +1,21 @@
+[Unit]
+Description=HydraKit Remote Screen: the Sovol M1D's touchscreen in a browser
+After=network.target
+
+[Service]
+Type=simple
+User=sovol
+# video: read /dev/fb0. input: write taps to /dev/input/event4.
+SupplementaryGroups=video input
+ExecStart=/usr/bin/python3 /home/sovol/hydrakit-remotescreen/remote_screen.py
+Restart=on-failure
+RestartSec=5
+# Exit 10: HelixScreen is installed and shares the screen itself. The unit
+# stays enabled, so it comes back at a boot after HelixScreen is removed.
+RestartPreventExitStatus=10
+SuccessExitStatus=10
+# never in the way of a print
+Nice=10
+
+[Install]
+WantedBy=multi-user.target
