@@ -48,8 +48,8 @@ Remote Screen is for Sovol's own screen. HelixScreen shares its screen itself
 - Remote Screen turns itself off and takes its link out of Mainsail's sidebar.
 - HydraKit turns on HelixScreen's screen sharing, **with remote control**. The
   screen is then in Mainsail as the webcam **HelixScreen Screen**, or at
-  `http://<printer-ip>:7130/`. HydraKit does this once: if you turn sharing off
-  on the screen later, it stays off.
+  `http://<printer-ip>/helixscreen/screen/`. HydraKit does this once: if you
+  turn sharing off on the screen later, it stays off.
 
 When HelixScreen is removed, Remote Screen comes back.
 
