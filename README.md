@@ -1,8 +1,8 @@
 # HydraKit Remote Screen for the Sovol M1D
 
-> **EXPERIMENTAL.** An earlier copy showed the picture and passed one tap on a
-> real M1D. This version, with the HelixScreen handover, has only been tested
-> on an emulated M1D.
+> **EXPERIMENTAL.** The picture, a tap and the link in Mainsail worked on a real
+> M1D, in an earlier version. The HelixScreen handover was added later and
+> passed on an emulated M1D.
 
 Shows the Sovol M1D's touchscreen in a web browser. With taps switched on, a
 click on the page taps the printer's screen.
